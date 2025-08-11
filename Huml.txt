@@ -1,0 +1,8 @@
+document.getElementById("startButton").addEventListener("click", function() {
+    // إخفاء زر البداية وعرض محتوى اللعبة
+    document.getElementById("startButton").style.display = "none";
+    document.getElementById("game-area").style.display = "block";
+
+    // إضافة التفاعلات هنا (مثال: عداد الوقت، جمع النقاط)
+    alert("اللعبة بدأت! استمتع!");
+});
